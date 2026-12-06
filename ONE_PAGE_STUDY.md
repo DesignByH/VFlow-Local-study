@@ -3,6 +3,9 @@
 **VFlow Local (`Flow-P` Precision & `Flow-T` Turbo) — Zero-Configuration Acceleration & Hang Rescue for Unmodified ComfyUI Workflows**  
 *Author: Chris H. · Released: 6 December 2026 · Engineered and validated with **AVC (Advanced Vision Coordinator)** · Patent Pending*
 
+[![DOI: 10.5281/zenodo.24908951](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24908951-blue)](https://doi.org/10.5281/zenodo.24908951)
+![Paper & Figures: CC BY 4.0](https://img.shields.io/badge/paper%20%26%20figures-CC%20BY%204.0-blue)
+
 ---
 
 ![VFlow Local One-Page Executive Study](figures/vflow_local_one_page_study.png)

@@ -4,6 +4,7 @@
 
 **Author:** Chris H. · **Released:** 6 December 2026 · *Engineered and validated with **AVC (Advanced Vision Coordinator)** · Patent Pending*
 
+[![DOI: 10.5281/zenodo.24908951](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24908951-blue)](https://doi.org/10.5281/zenodo.24908951)
 ![Paper & Figures: CC BY 4.0](https://img.shields.io/badge/paper%20%26%20figures-CC%20BY%204.0-blue)
 
 **Companion Executive Summary:** [One-Page Executive Study (`ONE_PAGE_STUDY.md`)](ONE_PAGE_STUDY.md) · [300-DPI Print Sheet (`VFlow_Local_One_Page_Study.pdf`)](VFlow_Local_One_Page_Study.pdf) · [Sister DirectX 12 Gaming Study (`VFlow`)](https://github.com/DesignByH/VFlow-study)
@@ -292,6 +293,7 @@ All manuscript text, tables, and figures in this repository are licensed under *
   institution = {VFlow Systems Research},
   year        = {2026},
   month       = dec,
+  doi         = {10.5281/zenodo.24908951},
   url         = {https://github.com/DesignByH/VFlow-Local-study}
 }
 ```
