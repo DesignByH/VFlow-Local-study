@@ -1,0 +1,32 @@
+VFlow Local Public Study Release
+Copyright (c) 2026 Chris H.
+
+All reports, manuscript text, tables, and figures in this repository
+(README.md, ONE_PAGE_STUDY.md, VFlow_Local_One_Page_Study.pdf, CITATION.cff, and figures/)
+are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Important Exclusions & Patent Reservation:
+  1. Proprietary Runtime Excluded: The VFlow Local runtime software (its source code and compiled binaries) is
+     proprietary, is not part of this repository, and is not licensed under this repository.
+  2. No Patent or Trademark License (Patent Pending): Pursuant to Section 2(b)(2) of the CC BY 4.0 International
+     Public License, patent and trademark rights are explicitly NOT licensed under this release. All patent rights
+     covering the VFlow and VFlow Local architectures and methods are expressly reserved
+     (U.S. Provisional Patent Applications Pending).
+
+--------------------------------------------------------------------------------------------------------------------
+Creative Commons Attribution 4.0 International (CC BY 4.0) — Summary
+--------------------------------------------------------------------------------------------------------------------
+
+You are free to:
+  - Share: copy and redistribute the material in any medium or format
+  - Adapt: remix, transform, and build upon the material for any purpose, even commercially
+
+Under the following terms:
+  - Attribution: You must give appropriate credit, provide a link to the license, and indicate if changes were made.
+    Credit as: "Chris H., ComfyUI on 8-16 GB Windows GPUs: 16 / 16 Stock Video Hangs Rescued, Up to 2.74x Faster Generation While Keeping Precision, and Emulated 8 GB / PCIe 3.0 Outperforming Stock 12 GB / PCIe 5.0 Across 194 Audited Runs, 2026".
+  - No additional restrictions: You may not apply legal terms or technological measures that legally restrict others
+    from doing anything the license permits.
+  - No patent or trademark license: Patent and trademark rights are not licensed under CC BY 4.0 (Section 2(b)(2)).
+
+This is a human-readable summary of (and not a substitute for) the license. The full legal code is available at:
+https://creativecommons.org/licenses/by/4.0/legalcode

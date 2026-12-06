@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you reference this paper or its figures, please cite it as below."
+type: dataset
+title: "ComfyUI on 8-16 GB Windows GPUs: 16 / 16 Stock Video Hangs Rescued, Up to 2.74x Faster Generation While Keeping Precision, and Emulated 8 GB / PCIe 3.0 Outperforming Stock 12 GB / PCIe 5.0 Across 194 Audited Runs"
+abstract: >-
+  Empirical 194-run multi-regime study evaluating VFlow Local (Flow-P Precision and Flow-T Turbo) on unmodified
+  ComfyUI image and video diffusion pipelines (17.25-38.03 GB stacks) across 8 GB, 12 GB, and uncapped 16 GB VRAM
+  budgets on Windows 11 and Cloud NVIDIA L4. Demonstrates 16 / 16 Stock heavy video hangs rescued across 8-16 GB
+  (including uncapped 16 GB), up to -13,809.4 MiB (7.55x) lower Windows WDDM shared-VRAM spill, bit-exact lossless
+  parity on untiled Flow-P pipelines (44 / 44 MSE = 0.0), 72.6%-95.8% uncapped 16 GB speed retention on 12 GB caps
+  (79.7% E2E / 90.1% steady-step on 8 GB Flux.1-dev), up to 2.74x faster video generation, and 96% PCIe 3.0 bus
+  overlap enabling an emulated 8 GB / PCIe 3.0 / 1,200 MHz configuration to outperform Stock 12 GB / PCIe 5.0 mean.
+authors:
+  - given-names: "Chris"
+    family-names: "H."
+date-released: "2026-12-06"
+version: "1.0.0"
+url: "https://github.com/DesignByH/VFlow-Local-study"
+repository-code: "https://github.com/DesignByH/VFlow-Local-study"
+license: CC-BY-4.0
+keywords:
+  - VFlow Local
+  - Flow-P
+  - Flow-T
+  - VRAM management
+  - WDDM
+  - CUDA Graphs
+  - diffusion models
+  - ComfyUI
+  - GPU performance

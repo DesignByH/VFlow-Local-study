@@ -1,0 +1,23 @@
+{
+  "title": "ComfyUI on 8-16 GB Windows GPUs: 16 / 16 Stock Video Hangs Rescued, Up to 2.74x Faster Generation While Keeping Precision, and Emulated 8 GB / PCIe 3.0 Outperforming Stock 12 GB / PCIe 5.0 Across 194 Audited Runs",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "publication_date": "2026-12-06",
+  "creators": [
+    {
+      "name": "H., Chris"
+    }
+  ],
+  "description": "Empirical 194-run multi-regime study evaluating VFlow Local (Flow-P Precision and Flow-T Turbo) on unmodified ComfyUI image and video diffusion pipelines (17.25-38.03 GB stacks) across 8 GB, 12 GB, and uncapped 16 GB VRAM budgets on Windows 11 and Cloud NVIDIA L4. Patent Pending.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "VFlow Local",
+    "VRAM management",
+    "WDDM",
+    "CUDA Graphs",
+    "diffusion models",
+    "ComfyUI",
+    "GPU performance"
+  ]
+}
