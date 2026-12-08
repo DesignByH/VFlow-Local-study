@@ -10,6 +10,8 @@
 > [!IMPORTANT]
 > **Update — `VFlow Local` Public Beta Now Live on Patreon:** **`VFlow Local` for ComfyUI** is a premium local GPU optimization tool (now in **Public Beta**) designed to **save you from buying a new GPU** — rescuing `16 / 16` stock Windows video hangs across `8–16 GB` cards and delivering up to `2.74×` faster generation on your existing hardware: **[Get the VFlow Local Public Beta on Patreon](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)**
 
+[![VFlow Local for ComfyUI — Public Beta on Patreon](figures/vflow_local_hero_banner.png)](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
+
 ---
 
 ![Windows WDDM Spill vs. VFlow Local — One-Page Study](figures/vflow_local_one_page_study.png)
