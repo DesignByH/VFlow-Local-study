@@ -11,7 +11,7 @@
 **Companion Executive Summary:** [One-Page Executive Study (`ONE_PAGE_STUDY.md`)](ONE_PAGE_STUDY.md) · [300-DPI Print Sheet (`VFlow_Local_One_Page_Study.pdf`)](VFlow_Local_One_Page_Study.pdf) · [Sister DirectX 12 Gaming Study (`VFlow`)](https://github.com/DesignByH/VFlow-study) · [Patreon Release](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
 
 > [!IMPORTANT]
-> **Update — `VFlow Local` Release Now Live on Patreon:** The **`VFlow Local` for ComfyUI** release is now available on Patreon: **[Get VFlow Local on Patreon](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)**
+> **Update — `VFlow Local` Premium Release Now Live on Patreon:** **`VFlow Local` for ComfyUI** is a premium local GPU optimization tool designed to **save you from buying a new GPU** — rescuing `16 / 16` stock Windows video hangs across `8–16 GB` cards and delivering up to `2.74×` faster generation on your existing hardware: **[Get VFlow Local on Patreon](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)**
 
 ---
 

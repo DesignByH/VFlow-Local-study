@@ -8,7 +8,7 @@
 [![Patreon: VFlow Local Release](https://img.shields.io/badge/Patreon-VFlow%20Local%20Release-FF424D?logo=patreon&logoColor=white)](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
 
 > [!IMPORTANT]
-> **Update — `VFlow Local` Release Now Live on Patreon:** The **`VFlow Local` for ComfyUI** release is now available on Patreon: **[Get VFlow Local on Patreon](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)**
+> **Update — `VFlow Local` Premium Release Now Live on Patreon:** **`VFlow Local` for ComfyUI** is a premium local GPU optimization tool designed to **save you from buying a new GPU** — rescuing `16 / 16` stock Windows video hangs across `8–16 GB` cards and delivering up to `2.74×` faster generation on your existing hardware: **[Get VFlow Local on Patreon](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)**
 
 ---
 
