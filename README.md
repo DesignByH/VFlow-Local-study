@@ -6,8 +6,12 @@
 
 [![DOI: 10.5281/zenodo.24908951](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24908951-blue)](https://doi.org/10.5281/zenodo.24908951)
 ![Paper & Figures: CC BY 4.0](https://img.shields.io/badge/paper%20%26%20figures-CC%20BY%204.0-blue)
+[![Patreon: VFlow Local Release](https://img.shields.io/badge/Patreon-VFlow%20Local%20Release-FF424D?logo=patreon&logoColor=white)](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
 
-**Companion Executive Summary:** [One-Page Executive Study (`ONE_PAGE_STUDY.md`)](ONE_PAGE_STUDY.md) · [300-DPI Print Sheet (`VFlow_Local_One_Page_Study.pdf`)](VFlow_Local_One_Page_Study.pdf) · [Sister DirectX 12 Gaming Study (`VFlow`)](https://github.com/DesignByH/VFlow-study)
+**Companion Executive Summary:** [One-Page Executive Study (`ONE_PAGE_STUDY.md`)](ONE_PAGE_STUDY.md) · [300-DPI Print Sheet (`VFlow_Local_One_Page_Study.pdf`)](VFlow_Local_One_Page_Study.pdf) · [Sister DirectX 12 Gaming Study (`VFlow`)](https://github.com/DesignByH/VFlow-study) · [Patreon Release](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
+
+> [!IMPORTANT]
+> **Update — `VFlow Local` Release Now Live on Patreon:** The **`VFlow Local` for ComfyUI** release is now available on Patreon: **[Get VFlow Local on Patreon](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)**
 
 ---
 
