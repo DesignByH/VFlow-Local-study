@@ -11,9 +11,11 @@
 **Companion Executive Summary:** [One-Page Executive Study (`ONE_PAGE_STUDY.md`)](ONE_PAGE_STUDY.md) · [300-DPI Print Sheet (`VFlow_Local_One_Page_Study.pdf`)](VFlow_Local_One_Page_Study.pdf) · [Sister DirectX 12 Gaming Study (`VFlow`)](https://github.com/DesignByH/VFlow-study) · [Patreon Public Beta](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
 
 > [!IMPORTANT]
-> **Update — `VFlow Local` Public Beta Now Live on Patreon:** **`VFlow Local` for ComfyUI** is a premium local GPU optimization tool (now in **Public Beta**) designed to **save you from buying a new GPU** — rescuing `16 / 16` stock Windows video hangs across `8–16 GB` cards and delivering up to `2.74×` faster generation on your existing hardware: **[Get the VFlow Local Public Beta on Patreon](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)**
+> **Update — `VFlow Local` Public Beta Now Live on Patreon (Patreon Membership Required):** **`VFlow Local` for ComfyUI** is a premium local GPU optimization tool (now in **Public Beta**; **Patreon membership required** for download/access) designed to **save you from buying a new GPU** — rescuing `16 / 16` stock Windows video hangs across `8–16 GB` cards and delivering up to `2.74×` faster generation on your existing hardware: **[Get the VFlow Local Public Beta on Patreon](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)**
 
 [![VFlow Local for ComfyUI — Public Beta on Patreon](figures/vflow_local_hero_banner.png)](https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
+
+*Patreon membership required for VFlow Local Public Beta access. The 194-run study, tables, and figures below are completely free.*
 
 ---
 
